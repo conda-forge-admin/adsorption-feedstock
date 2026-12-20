@@ -22,17 +22,17 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - arrayff >=0.2
     - ase <=3.29
-    - graphatoms >=4.0
-    - hydra-core >=1.1
+    - arrayff >=0.2
     - joblib
     - numpy
-    - pyyaml >=6
-    - rdkit
-    - scikit-learn
     - scipy
+    - scikit-learn
     - typing-extensions
+    - graphatoms >=4.1
+    - rdkit
+    - hydra-core >=1.1
+    - pyyaml >=6
 
 tests:
   - python:
